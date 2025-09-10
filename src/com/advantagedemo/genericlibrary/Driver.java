@@ -1,4 +1,4 @@
-package com.snipeit.genericlibrary;
+package com.advantagedemo.genericlibrary;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;

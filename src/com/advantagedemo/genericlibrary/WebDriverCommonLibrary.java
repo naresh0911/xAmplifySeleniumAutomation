@@ -1,11 +1,11 @@
-package com.snipeit.genericlibrary;
+package com.advantagedemo.genericlibrary;
 
 import java.time.Duration;
-import java.util.Random;
-
 import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -24,15 +24,6 @@ public class WebDriverCommonLibrary {
 	
 	public void waitForCssSelectorPresent(String cssSelector){
 		wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(cssSelector)));
-	}
-	
-	public void waitForElementsPresent(String cssSelector){
-		wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector(cssSelector)));
-	}
-	
-	
-	public void waitForLinkTextPresent(String linkName){
-		wait.until(ExpectedConditions.presenceOfElementLocated(By.linkText(linkName)));
 	}
 	
 	public boolean waitForInvisibilityOfElementLocated(String cssSelector) {
@@ -60,13 +51,12 @@ public class WebDriverCommonLibrary {
 		alert.dismiss();
 	}
 	
-	public long randomNumber() {
-		Random random = new Random();
-		long randomNum = random.nextInt(10000);
-		return randomNum;
-	}
-	
 	public void maximizeWindow() {
 		Driver.driver.manage().window().maximize();
+	}
+	
+	public void sendKeysTab() {
+		Actions act=new Actions(Driver.driver);
+		act.sendKeys(Keys.TAB).perform();;
 	}
 }
