@@ -12,7 +12,7 @@ public static WebDriver driver;
 		if(Constants.browser.equals("chrome")){
 			driver = new ChromeDriver();
 		} else if(Constants.browser.equals("edge")){
-			System.setProperty("webdriver.edge.driver", "C:\\Workspace\\PlanitTechAssessment\\Drivers\\msedgedriver.exe");
+			System.setProperty("webdriver.edge.driver", "C:\\Workspace\\XAmplifyAssessment\\Drivers\\msedgedriver.exe");
 			driver = new EdgeDriver();
 		}
 		

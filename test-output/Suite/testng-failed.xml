@@ -3,12 +3,14 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="com.snipeit.tests.Tests">
+      <class name="com.advantagedemo.tests.RegisterAccount">
         <methods>
-          <include name="Test1"/>
+          <include name="configAfterClass"/>
+          <include name="mandatoryFieldErrorMessagesDisplayAndClear"/>
+          <include name="captureScreenshotOnFailure"/>
           <include name="configBeforeClass"/>
         </methods>
-      </class> <!-- com.snipeit.tests.Tests -->
+      </class> <!-- com.advantagedemo.tests.RegisterAccount -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
